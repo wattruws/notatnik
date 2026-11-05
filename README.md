@@ -39,3 +39,9 @@ GitHub zaleca dzielenie dużych zadań na mniejsze, jednoznaczne kroki
 odczytano 29 października 2026). W przypadku notatnika warto osobno opisać
 format pliku, kolejność wpisów i obsługę błędu; ułatwia to sprawdzenie każdej
 z tych właściwości zamiast oceny całej aplikacji naraz.
+
+GitHub Copilot zaleca też dostarczać istotny kontekst, na przykład wskazać
+pliki lub kod, których dotyczy zadanie ([dokumentacja GitHub Copilot](https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-engineering),
+odczytano 5 listopada 2026). Wskazanie `rundy/runda 3` pozwoliło umieścić
+tę wersję notatnika we własnym katalogu i nie zmieniać projektu poprzedniej
+rundy.
